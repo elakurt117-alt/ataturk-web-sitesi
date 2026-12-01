@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atatürk | Bir Liderin İzinde</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f1eb;
+    color: #292929;
+}
+
+nav {
+    background: #17202b;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d9aaaa;
+}
+
+.hero {
+    background: #17202b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    color: #dedede;
+    font-size: 17px;
+}
+
+.hero img {
+    width: 190px;
+    height: 240px;
+    object-fit: cover;
+    border: 4px solid white;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.baslik {
+    text-align: center;
+    color: #a52a2a;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.giris {
+    text-align: center;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.kartlar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.kart {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000018;
+}
+
+.kart img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.icerik {
+    padding: 18px;
+}
+
+.icerik h3 {
+    color: #a52a2a;
+    font-size: 20px;
+}
+
+.icerik p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.kaynak {
+    font-size: 12px;
+    color: #555;
+}
+
+.kaynak a {
+    color: #a52a2a;
+}
+
+.ozellikler {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.ozellik {
+    background: #17202b;
+    color: white;
+    padding: 23px 10px;
+    text-align: center;
+    border-radius: 9px;
+}
+
+.tarih {
+    background: white;
+    padding: 17px;
+    margin: 12px 0;
+    border-left: 5px solid #a52a2a;
+    border-radius: 5px;
+}
+
+.tarih strong {
+    color: #a52a2a;
+}
+
+footer {
+    background: #17202b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #e4b7a0;
+}
+
+@media(max-width: 700px) {
+    .kartlar {
+        grid-template-columns: 1fr;
+    }
+
+    .ozellikler {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#miras">Hayatı ve Mirası</a>
+    <a href="#ozellikler">Kişilik Özellikleri</a>
+    <a href="#tarihler">Önemli Tarihler</a>
+</nav>
+
+<header class="hero" id="anasayfa">
+
+    <h1>MUSTAFA KEMAL ATATÜRK</h1>
+
+    <p>Bir Liderin İzinde</p>
+
+    <p>Hayatı, mücadelesi ve Türkiye'ye bıraktığı miras...</p>
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Kemal_Atat%C3%BCrk_portrait.jpg"
+    alt="Mustafa Kemal Atatürk">
+
+</header>
+
+<section>
+
+    <h2 class="baslik">Atatürk Kimdir?</h2>
+
+    <p class="giris">
+    Mustafa Kemal Atatürk, 1881 yılında Selanik'te doğmuştur.
+    Türk asker ve devlet adamıdır. Türk Kurtuluş Savaşı'nın
+    önderi, Türkiye Cumhuriyeti'nin kurucusu ve ilk
+    Cumhurbaşkanıdır. Ülkesinin bağımsızlığı ve gelişmesi
+    için önemli çalışmalar yapmıştır.
+    10 Kasım 1938 tarihinde İstanbul'da hayatını kaybetmiştir.
+    </p>
+
+</section>
+
+<section id="miras">
+
+    <h2 class="baslik">Atatürk'ün Üç Önemli Mirası</h2>
+
+    <div class="kartlar">
+
+        <article class="kart">
+
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk_Kocatepe%27de.jpg"
+            alt="Atatürk Kocatepe'de">
+
+            <div class="icerik">
+
+                <h3>1. Millî Mücadele</h3>
+
+                <p>
+                Mustafa Kemal Atatürk, 19 Mayıs 1919'da
+                Samsun'a çıkarak Millî Mücadele sürecinin
+                önemli adımlarından birini attı.
+                Türk milletinin bağımsızlığı için mücadele etti.
+                Kurtuluş Savaşı'nın kazanılmasında önemli
+                rol oynadı.
+                </p>
+
+                <p class="kaynak">
+                Fotoğraf:
+                <a href="https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Kocatepe%27de.jpg">
+                Wikimedia Commons
+                </a>
+                </p>
+
+            </div>
+        </article>
+
+        <article class="kart">
+
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk.jpg"
+            alt="Mustafa Kemal Atatürk portresi">
+
+            <div class="icerik">
+
+                <h3>2. Cumhuriyet'in İlanı</h3>
+
+                <p>
+                29 Ekim 1923 tarihinde Cumhuriyet ilan edildi.
+                Mustafa Kemal Atatürk, Türkiye Cumhuriyeti'nin
+                ilk Cumhurbaşkanı oldu. Cumhuriyet yönetimiyle
+                halk egemenliği esas alındı.
+                </p>
+
+                <p class="kaynak">
+                Fotoğraf:
+                <a href="https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk.jpg">
+                Wikimedia Commons
+                </a>
+                </p>
+
+            </div>
+        </article>
+
+        <article class="kart">
+
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_harf_devriminde.jpg"
+            alt="Atatürk Harf İnkılabı sırasında">
+
+            <div class="icerik">
+
+                <h3>3. Eğitim ve Yenilikler</h3>
+
+                <p>
+                Atatürk eğitime ve bilime büyük önem verdi.
+                1928 yılında Harf İnkılabı gerçekleştirildi.
+                Yeni Türk harflerinin halka öğretilmesi için
+                çalışmalar yapıldı. Eğitim alanında önemli
+                yenilikler gerçekleştirildi.
+                </p>
+
+                <p class="kaynak">
+                Fotoğraf:
+                <a href="https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_harf_devriminde.jpg">
+                Wikimedia Commons
+                </a>
+                </p>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section id="ozellikler">
+
+    <h2 class="baslik">Atatürk'ün Kişilik Özellikleri</h2>
+
+    <div class="ozellikler">
+
+        <div class="ozellik">İleri Görüşlü</div>
+        <div class="ozellik">Lider</div>
+        <div class="ozellik">Vatansever</div>
+        <div class="ozellik">Çalışkan</div>
+        <div class="ozellik">Kararlı</div>
+        <div class="ozellik">Yenilikçi</div>
+        <div class="ozellik">Akılcı</div>
+        <div class="ozellik">Barışçıl</div>
+        <div class="ozellik">Eğitime Önem Veren</div>
+
+    </div>
+
+</section>
+
+<section id="tarihler">
+
+    <h2 class="baslik">Önemli Tarihler</h2>
+
+    <div class="tarih">
+        <strong>1881:</strong> Selanik'te doğdu.
+    </div>
+
+    <div class="tarih">
+        <strong>19 Mayıs 1919:</strong> Samsun'a çıktı.
+    </div>
+
+    <div class="tarih">
+        <strong>23 Nisan 1920:</strong> Türkiye Büyük Millet Meclisi açıldı.
+    </div>
+
+    <div class="tarih">
+        <strong>29 Ekim 1923:</strong> Cumhuriyet ilan edildi.
+    </div>
+
+    <div class="tarih">
+        <strong>10 Kasım 1938:</strong> İstanbul'da hayatını kaybetti.
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="baslik">Kaynakça</h2>
+
+    <p class="giris">
+        <a href="https://ataturkansiklopedisi.gov.tr/">
+        Atatürk Ansiklopedisi
+        </a>
+        <br><br>
+
+        <a href="https://www.tccb.gov.tr/">
+        T.C. Cumhurbaşkanlığı
+        </a>
+        <br><br>
+
+        <a href="https://www.ktb.gov.tr/">
+        T.C. Kültür ve Turizm Bakanlığı
+        </a>
+        <br><br>
+
+        <a href="https://commons.wikimedia.org/">
+        Wikimedia Commons Fotoğraf Arşivi
+        </a>
+    </p>
+
+</section>
+
+<footer>
+
+    <h3>ATATÜRK | BİR LİDERİN İZİNDE</h3>
+
+    <p>Saygı, minnet ve özlemle...</p>
+
+    <p>Hazırlayan: Ela</p>
+
+    <p>© 2026 - Atatürk Tanıtım Projesi</p>
+
+</footer>
+
+</body>
+</html>
